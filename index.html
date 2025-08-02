@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>KiteX - Trading Platform</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">KiteX</div>
+    <div class="nav-right">Welcome, Trader</div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <section class="watchlist">
+        <h2>Watchlist</h2>
+        <ul>
+          <li><span>RELIANCE</span><span>₹2850.00</span></li>
+          <li><span>TCS</span><span>₹3725.50</span></li>
+          <li><span>INFY</span><span>₹1460.90</span></li>
+          <li><span>HDFCBANK</span><span>₹1650.30</span></li>
+        </ul>
+      </section>
+
+      <section class="order-book">
+        <h2>Order Book</h2>
+        <ul>
+          <li><span class="buy">Buy</span> 100 @ ₹2851.00</li>
+          <li><span class="sell">Sell</span> 120 @ ₹2853.20</li>
+          <li><span class="buy">Buy</span> 250 @ ₹2850.50</li>
+        </ul>
+      </section>
+    </aside>
+
+    <main class="main-content">
+      <section class="chart">
+        <h2>RELIANCE - Chart</h2>
+        <div class="chart-box">
+          <iframe
+            src="https://s.tradingview.com/widgetembed/?symbol=NSE%3ARELIANCE&interval=D&theme=light&style=1&locale=en&utm_source=yourdomain.com&utm_medium=widget&utm_campaign=chart&utm_term=NSE%3ARELIANCE"
+            frameborder="0"
+            allowtransparency="true"
+            scrolling="no"
+            width="100%"
+            height="400">
+          </iframe>
+        </div>
+      </section>
+
+      <section class="order-form">
+        <h2>Place Order</h2>
+        <form>
+          <label>Symbol</label>
+          <input type="text" placeholder="e.g., RELIANCE" />
+
+          <label>Quantity</label>
+          <input type="number" placeholder="e.g., 100" />
+
+          <div class="buttons">
+            <button type="submit" class="buy">Buy</button>
+            <button type="button" class="sell">Sell</button>
+          </div>
+        </form>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
